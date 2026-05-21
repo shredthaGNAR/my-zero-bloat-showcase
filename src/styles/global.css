@@ -1,0 +1,163 @@
+@import "tailwindcss";
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/inter';
+
+@theme {
+  /* Paleta base: light profesional, azul/corporativa */
+  --color-background: #F8FAFC;
+  --color-accent: #0284C7;
+  --color-maintext: #0F172A;
+  --color-subtext: #475569;
+  --color-textrain: #94A3B8;
+
+  /* Fonts */
+  --font-heading: "Space Grotesk Variable", sans-serif;
+  --font-body: "Inter Variable", sans-serif;
+
+  /* Custom Animations */
+  --animate-fall: fall linear forwards;
+  --animate-bounce-twice: double-bounce-pause 5.6s ease-in-out infinite;
+
+  @keyframes fall {
+    0% { transform: translateY(-5vh); opacity: 0; }
+    10% { opacity: 0.5; }
+    90% { opacity: 0.3; }
+    100% { transform: translateY(90vh); opacity: 0; }
+  }
+
+  @keyframes double-bounce-pause {
+    0%, 5.3%, 10.7%, 100% { transform: translateY(0); }
+    2.6% { transform: translateY(-8px); }
+    8% { transform: translateY(-8px); }
+  }
+
+  @keyframes launch {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-50px) scale(0.5); opacity: 0; }
+  }
+}
+
+@layer base {
+  /* Default Theme - Light */
+  :root,
+  [data-theme="default-light"] {
+    --color-background: #F8FAFC;
+    --color-accent: #0284C7;
+    --color-maintext: #0F172A;
+    --color-subtext: #475569;
+    --color-textrain: #94A3B8;
+  }
+
+  /* Default Theme - Dark */
+  [data-theme="default-dark"] {
+    --color-background: #07111F;
+    --color-accent: #38BDF8;
+    --color-maintext: #F8FAFC;
+    --color-subtext: #CBD5E1;
+    --color-textrain: #64748B;
+  }
+
+  /* Strategic Architect - Dark */
+  [data-theme="strategic-dark"] {
+    --color-background: #07111F;
+    --color-accent: #38BDF8;
+    --color-maintext: #F8FAFC;
+    --color-subtext: #CBD5E1;
+    --color-textrain: #64748B;
+  }
+
+  /* Strategic Architect - Light */
+  [data-theme="strategic-light"] {
+    --color-background: #F8FAFC;
+    --color-accent: #0284C7;
+    --color-maintext: #0F172A;
+    --color-subtext: #475569;
+    --color-textrain: #94A3B8;
+  }
+
+  /* Modern Innovator - Dark */
+  [data-theme="innovator-dark"] {
+    --color-background: #07111F;
+    --color-accent: #10B981;
+    --color-maintext: #F8FAFC;
+    --color-subtext: #CBD5E1;
+    --color-textrain: #64748B;
+  }
+
+  /* Modern Innovator - Light */
+  [data-theme="innovator-light"] {
+    --color-background: #F0FDF4;
+    --color-accent: #059669;
+    --color-maintext: #064E3B;
+    --color-subtext: #475569;
+    --color-textrain: #7FBC9E;
+  }
+
+  /* Executive Minimalist - Dark */
+  [data-theme="executive-dark"] {
+    --color-background: #111827;
+    --color-accent: #F59E0B;
+    --color-maintext: #F9FAFB;
+    --color-subtext: #D1D5DB;
+    --color-textrain: #6B7280;
+  }
+
+  /* Executive Minimalist - Light */
+  [data-theme="executive-light"] {
+    --color-background: #FFFBEB;
+    --color-accent: #B45309;
+    --color-maintext: #1F2937;
+    --color-subtext: #6B7280;
+    --color-textrain: #D6A46A;
+  }
+
+  *::selection {
+    @apply bg-accent text-background;
+  }
+
+  body {
+    @apply font-body antialiased text-maintext;
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--color-background), black 4%) 0%,
+      var(--color-background) 50%,
+      color-mix(in srgb, var(--color-background), white 8%) 100%
+    );
+    background-attachment: fixed;
+    min-height: 100vh;
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply py-12 md:py-20 px-4 md:px-0;
+  }
+
+  .falling-letter {
+    @apply absolute font-heading font-extralight select-none pointer-events-none leading-none;
+    animation: fall linear forwards;
+  }
+
+  .launching {
+    animation: launch 0.5s ease-in forwards;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 100px;
+  background-color: color-mix(in srgb, var(--color-accent), transparent 50%);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--color-accent), transparent 25%);
+}

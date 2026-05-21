@@ -1,0 +1,72 @@
+{
+  "name": "Camilo Acuña Yáñez",
+  "photoUrl": "imagen icono.svg",
+  "intro": "Ingeniero Comercial mención Economía, especializado en análisis de datos, Business Intelligence, reporting ejecutivo y automatización de procesos. Trabajo con Power BI, SQL, Python, Excel y VBA para transformar datos complejos en indicadores, dashboards e insights accionables para la toma de decisiones.",
+  "introHtml": "Ingeniero Comercial mención Economía, especializado en <span class='text-white font-bold'>análisis de datos</span>, <span class='text-white font-bold'>Business Intelligence</span>, reporting ejecutivo y automatización de procesos. Trabajo con <span class='text-white font-bold'>Power BI</span>, <span class='text-white font-bold'>SQL</span>, <span class='text-white font-bold'>Python</span>, Excel y VBA para transformar datos complejos en indicadores, dashboards e insights accionables para la toma de decisiones.",
+  "webpageTitle": "Camilo Acuña | Analista de Datos y BI",
+  "resumeUrl": "/CV_Camilo_A.pdf",
+
+  "_comment": "Add your social links below. Leave the 'url' empty to hide the icon. Set 'showInContact' to true or false to control if it appears in the Contact section.",
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/camiloacunay",
+      "icon": "mdi:github",
+      "showInContact": true
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/camilo-acuna-y/",
+      "icon": "mdi:linkedin",
+      "showInContact": true
+    },
+    {
+      "name": "Leetcode",
+      "url": "",
+      "icon": "devicon-plain:leetcode",
+      "showInContact": false
+    },
+    {
+      "name": "Behance",
+      "url": "",
+      "icon": "devicon-plain:behance",
+      "showInContact": false
+    },
+    {
+      "name": "Email",
+      "url": "mailto:camilo.acuna.y@usach.cl",
+      "icon": "mdi:email",
+      "showInContact": true
+    },
+    {
+      "name": "Whatsapp",
+      "url": "",
+      "icon": "mdi:whatsapp",
+      "showInContact": true
+    },
+    {
+      "name": "Facebook",
+      "url": "",
+      "icon": "mdi:facebook",
+      "showInContact": false
+    },
+    {
+      "name": "Messenger",
+      "url": "",
+      "icon": "mdi:facebook-messenger",
+      "showInContact": false
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/wagacletas/",
+      "icon": "mdi:instagram",
+      "showInContact": true
+    },
+    {
+      "name": "Twitter",
+      "url": "",
+      "icon": "mdi:twitter",
+      "showInContact": false
+    }
+  ]
+}

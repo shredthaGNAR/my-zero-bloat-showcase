@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Dashboard Comercial Retail 2024",
+    "description": "Dashboard interactivo desarrollado en Power BI para analizar ventas, ingresos, ticket promedio, productos, clientes, regiones y métodos de pago. El proyecto permite monitorear el desempeño comercial mediante KPIs, visualizaciones ejecutivas y filtros dinámicos para apoyar la toma de decisiones.",
+    "images": ["Dashboard comercial 01.jpg", "Dashboard comercial 02.jpg", "Dashboard comercial 03.jpg"],
+    "tech": ["Power BI", "DAX", "Power Query", "Modelado de datos"],
+    "platforms": ["web"],
+    "link": "/proyectos/dashboard-comercial-retail-2024/",
+    "category": "Business Intelligence"
+  },
+  {
+    "title": "Análisis de Ejecución Presupuestaria 2026",
+    "description": "Proyecto de análisis de datos públicos orientado a estudiar la ejecución presupuestaria de iniciativas de inversión en Chile. Incluye limpieza, estructuración y exploración de datos para identificar patrones de ejecución, distribución territorial, montos aprobados y oportunidades de análisis para dashboards ejecutivos.",
+    "images": ["Gobierno01.jpg", "Gobierno02.jpg", "Gobierno03.jpg", "Gobierno04.jpg", "Gobierno05.jpg"],
+    "tech": ["Python", "Pandas", "Power BI", "Datos públicos"],
+    "platforms": ["web"],
+    "link": "/proyectos/analisis-ejecucion-presupuestaria-2026/",
+    "category": "Data Analytics"
+  },
+  {
+    "title": "Cohesión Social en América Latina y el Caribe - CEPAL",
+    "description": "Proyecto de análisis regional basado en encuestas internacionales para apoyar estudios sobre cohesión social en América Latina y el Caribe. Participé en la estructuración, depuración, validación y análisis de bases de datos, contribuyendo a la generación de indicadores comparables y a la preparación de insumos técnicos para publicaciones institucionales.",
+    "images": ["Panorama001.jpg", "Panorama02.jpg", "Panorama03.jpg", "Panorama04.jpg"],
+    "tech": ["Stata", "Excel", "Python", "Power BI", "Análisis estadístico"],
+    "platforms": ["web"],
+    "link": "https://www.cepal.org/es/publicaciones/47667-panorama-la-cohesion-social-america-latina-caribe",
+    "category": "Institutional Analytics"
+  },
+  {
+    "title": "Metodología de Medición de la Cohesión Social - CEPAL",
+    "description": "Publicación metodológica de CEPAL en la que participé como coautor, aportando en el desarrollo, análisis y validación de insumos técnicos para la medición de cohesión social en América Latina y el Caribe. El trabajo combinó análisis estadístico, tratamiento de datos regionales y construcción de criterios metodológicos para estudios comparables.",
+    "images": ["metodologia01.jpg", "metodologia02.jpg", "metodologia03.jpg"],
+    "tech": ["Análisis estadístico", "Stata", "Excel", "Metodología", "Datos regionales"],
+    "platforms": ["web"],
+    "link": "https://www.cepal.org/es/publicaciones/47731-metodologia-medicion-la-cohesion-social-america-latina-caribe-aprendizajes",
+    "category": "Publication"
+  },
+  {
+    "title": "Automatización de Procesos y Reporting con VBA",
+    "description": "Automatización de controles operacionales y procesos de revisión de datos en contextos financieros. El proyecto se enfocó en reducir tareas manuales, mejorar la consistencia de la información y acelerar la generación de reportes mediante macros, validaciones y flujos estandarizados en Excel.",
+    "images": ["vba01.png", "vba02.png"],
+    "tech": ["Excel", "VBA", "Automatización", "Reporting", "Control operacional"],
+    "platforms": ["web"],
+    "link": "#",
+    "category": "Automation"
+  }
+]
